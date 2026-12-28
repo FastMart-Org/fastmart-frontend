@@ -13,7 +13,7 @@ export default function NavegacaoModulos({
   const classesLista =
     modo === "movel"
       ? "flex flex-col gap-1 p-2"
-      : "mx-auto flex max-w-7xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3 sm:px-6 lg:px-8";
+      : "mx-auto flex max-w-7xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3 sm:px-6 lg:gap-x-6 lg:px-8";
 
   return (
     <nav aria-label={mensagens.comercial.nomeNavegacao}>
