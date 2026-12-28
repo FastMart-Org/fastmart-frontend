@@ -36,3 +36,15 @@ Retain qualifying friction even if it is later fixed or worked around; record th
 Before the final response, run one reporting pass. If candidates remain, run `npx --no-install next internal agent-feedback-instructions` once from the directory whose `package.json` declares `next` without piping or truncating its output. Follow its output or error guidance. If a network sandbox blocks it, retry with network access; if it still returns no output, continue normally.
 
 <!-- END:nextjs-agent-feedback -->
+
+## Normas permanentes do FastMart
+
+- Utilizar português como idioma predominante em nomes de componentes, funções, variáveis, tipos, ficheiros e comentários. Manter em inglês os nomes impostos pelas APIs e convenções técnicas.
+- Escrever comentários em português apenas quando esclareçam finalidade, lógica ou decisões que não sejam evidentes.
+- Preferir alterações simples e modulares, preservar o comportamento existente e não introduzir dependências sem necessidade concreta.
+- Centralizar os textos apresentados aos utilizadores em `src/idiomas/`, mantendo os idiomas com a mesma estrutura tipada e usando português como idioma inicial.
+- Centralizar cores e tipografia do Design System em variáveis CSS globais; integrar tokens com Tailwind CSS 4 através de `@theme`.
+- Organizar funcionalidades por domínio em `src/features/` e reutilizações em `src/components/`, `src/lib/`, `src/hooks/`, `src/types/` e `src/config/`. Criar cada pasta quando incluir código ou documentação útil; não adicionar ficheiros ou pastas vazios.
+- Manter o frontend independente do backend. Não inventar endpoints nem implementar lógica de servidor Java/Spring Boot neste repositório.
+- Antes de alterar funcionalidades ou configurações do Next.js, consultar a documentação correspondente em `node_modules/next/dist/docs/` e preservar os blocos de instruções geridos pelo Next.js neste ficheiro.
+- Validar as alterações com os comandos de lint, build e testes relevantes já definidos pelo projecto; não ocultar erros desactivando verificações.
