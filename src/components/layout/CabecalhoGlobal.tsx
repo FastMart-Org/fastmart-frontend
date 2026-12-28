@@ -3,6 +3,8 @@ import NavegacaoModulos from "@/components/layout/NavegacaoModulos";
 import BarraPesquisa from "@/components/layout/BarraPesquisa";
 import AcessoConta from "@/components/layout/AcessoConta";
 import AcessoCarrinho from "@/components/layout/AcessoCarrinho";
+import AcessoNotificacoes from "@/components/layout/AcessoNotificacoes";
+import MenuNavegacaoMovel from "@/components/layout/MenuNavegacaoMovel";
 
 export default function CabecalhoGlobal() {
   return (
@@ -15,9 +17,15 @@ export default function CabecalhoGlobal() {
         <div className="ml-auto flex shrink-0 items-center gap-3 sm:gap-5">
           <AcessoConta />
           <AcessoCarrinho />
+          <AcessoNotificacoes />
         </div>
+        <MenuNavegacaoMovel>
+          <NavegacaoModulos modo="movel" />
+        </MenuNavegacaoMovel>
       </div>
-      <NavegacaoModulos />
+      <div className="hidden sm:block">
+        <NavegacaoModulos />
+      </div>
     </header>
   );
 }

@@ -16,6 +16,11 @@ export const mensagens: MensagensTraduzidas = {
     conta: "Account",
     nomeAcessoCarrinho: "Shopping cart access",
     carrinho: "Cart",
+    nomeAcessoNotificacoes: "Notifications, coming soon",
+    notificacoes: "Notifications",
+    notificacoesEmBreve: "coming soon",
+    abrirMenuNavegacao: "Open navigation menu",
+    fecharMenuNavegacao: "Close navigation menu",
   },
   aplicacao: {
     nome: "FastMart",
