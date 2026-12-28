@@ -10,4 +10,15 @@ export const mensagens: MensagensTraduzidas = {
     nome: "FastMart",
     descricao: "Integrated digital commerce platform.",
   },
+  comercial: {
+    nomeNavegacao: "Business modules",
+    modulos: {
+      produtosFisicos: "Physical products",
+      produtosDigitais: "Digital products",
+      saas: "SaaS",
+      servicosProfissionais: "Professional services",
+      lojasExternas: "External stores",
+      arrendamentos: "Rentals",
+    },
+  },
 };
