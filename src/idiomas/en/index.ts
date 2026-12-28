@@ -11,6 +11,12 @@ export const mensagens: MensagensTraduzidas = {
     rotuloCampo: "Search FastMart",
     placeholder: "Products, services, stores, or solutions...",
   },
+  cabecalho: {
+    nomeAcessoConta: "Account access",
+    conta: "Account",
+    nomeAcessoCarrinho: "Shopping cart access",
+    carrinho: "Cart",
+  },
   aplicacao: {
     nome: "FastMart",
     descricao: "Integrated digital commerce platform.",

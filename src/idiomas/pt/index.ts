@@ -9,6 +9,12 @@ export const mensagens = {
     rotuloCampo: "Pesquisar no FastMart",
     placeholder: "Produtos, serviços, lojas ou soluções...",
   },
+  cabecalho: {
+    nomeAcessoConta: "Acesso à conta",
+    conta: "Conta",
+    nomeAcessoCarrinho: "Acesso ao carrinho",
+    carrinho: "Carrinho",
+  },
   aplicacao: {
     nome: "FastMart",
     descricao: "Plataforma integrada de comércio digital.",
