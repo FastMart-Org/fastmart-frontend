@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { configuracaoIdiomas } from "@/config/idiomas";
+import CabecalhoGlobal from "@/components/layout/CabecalhoGlobal";
 import { obterMensagens } from "@/idiomas";
 import "./globals.css";
 
@@ -23,7 +24,10 @@ export default function LayoutRaiz({ children }: LayoutProps<"/">) {
       lang={configuracaoIdiomas.inicial}
       className={`${fonteInter.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-sans">{children}</body>
+      <body className="min-h-full flex flex-col font-sans">
+        <CabecalhoGlobal />
+        {children}
+      </body>
     </html>
   );
 }
