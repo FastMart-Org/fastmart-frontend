@@ -4,6 +4,11 @@ export const mensagens = {
     pesquisar: "Pesquisar",
     cancelar: "Cancelar",
   },
+  pesquisa: {
+    nomeRegiao: "Pesquisa no FastMart",
+    rotuloCampo: "Pesquisar no FastMart",
+    placeholder: "Produtos, serviços, lojas ou soluções...",
+  },
   aplicacao: {
     nome: "FastMart",
     descricao: "Plataforma integrada de comércio digital.",

@@ -6,6 +6,11 @@ export const mensagens: MensagensTraduzidas = {
     pesquisar: "Search",
     cancelar: "Cancel",
   },
+  pesquisa: {
+    nomeRegiao: "FastMart search",
+    rotuloCampo: "Search FastMart",
+    placeholder: "Products, services, stores, or solutions...",
+  },
   aplicacao: {
     nome: "FastMart",
     descricao: "Integrated digital commerce platform.",
